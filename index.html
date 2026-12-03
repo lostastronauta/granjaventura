@@ -68,12 +68,25 @@ footer .wrap{display:flex;flex-direction: column; align-items: center; text-alig
   background: var(--white);
   box-shadow: 0 0 15px rgba(6, 255, 35, 0.5);
 }
+.hero-image {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 32px auto;
+  display: block;
+  filter: drop-shadow(0 0 20px rgba(6, 255, 35, 0.3));
+  animation: float 4s ease-in-out infinite;
+}
 @keyframes pulse-green {
   0%, 100% { text-shadow: 0 0 5px rgba(6, 255, 35, 0.3); }
   50% { text-shadow:  0 0 15px rgba(6, 255, 35, 0.8); }
 }
-@media (max-width:720px){section{padding:60px 0}.grid,.grid.three{grid-template-columns:1fr}.st li{grid-template-columns:64px 1fr}.st .n{font-size:1.2rem}}
-@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}section,.box,.st li{break-inside:avoid}.cover{min-height:auto}}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@media (max-width:720px){section{padding:60px 0}.grid,.grid.three{grid-template-columns:1fr}.st li{grid-template-columns:64px 1fr}.st .n{font-size:1.2rem}.hero-image{max-width:280px}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}section,.box,.st li{break-inside:avoid}.cover{min-height:auto}.hero-image{max-width:300px}}
 </style>
 </head>
 <body>
@@ -101,6 +114,7 @@ footer .wrap{display:flex;flex-direction: column; align-items: center; text-alig
   <p class="tag">// Propuesta de colaboración</p>
   <h1>Expedición<br>Granja Aventura</h1>
   <p class="sub">Misión de Rescate Ecoselar</p>
+  <img src="https://i0.wp.com/lostastronauta.org/wp-content/uploads/2026/11/ASTROMYKOS-2.png?w=600&ssl=1" alt="AstroMykos - Explorador Espacial" class="hero-image">
   <p class="lead">Una nave ha aterrizado de emergencia en la granja. La tripulación debe recuperar las piezas perdidas en el territorio para repararla y despegar. Una expedición real guiada por AstroMykos.</p>
   <div class="icons" aria-hidden="true">
     <svg class="ic"><use href="#i-rocket"/></svg><svg class="ic"><use href="#i-paw"/></svg><svg class="ic"><use href="#i-sprout"/></svg>
