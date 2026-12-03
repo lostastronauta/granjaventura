@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expedición Granja Aventura | Propuesta de Lost Astronauta SpA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--panel:#111815;--green:#06FF23;--forest:#2D4A3E;--white:#FFFFFF;--grey:#888888;
+--head:'Orbitron','Arial Black',sans-serif;--body:'Space Mono','Courier New',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--white);font-family:var(--body);font-size:16px;line-height:1.7}
+.wrap{max-width:940px;margin:0 auto;padding:0 24px}
+section{padding:88px 0;border-top:1px solid var(--panel)}
+h1,h2,h3{font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;line-height:1.15}
+h1{font-size:clamp(2.2rem,7vw,4.4rem);font-weight:900}
+h2{font-size:clamp(1.35rem,3.4vw,2rem);font-weight:700;margin-bottom:28px}
+h3{font-size:1rem;font-weight:700;margin-bottom:10px}
+p{max-width:68ch;margin-bottom:14px}
+.g{color:var(--green)} .dim{color:var(--grey)}
+.tag{font-size:.8rem;color:var(--grey);margin-bottom:20px}
+.ic{width:44px;height:44px;fill:none;stroke:var(--green);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic.sm{width:28px;height:28px}
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;border-top:0;padding:64px 0}
+.cover .sub{font-family:var(--head);color:var(--green);font-size:clamp(1rem,2.4vw,1.4rem);margin:22px 0 26px;letter-spacing:.08em; animation: pulse-green 3s infinite ease-in-out;}
+.cover .for{margin-top:48px;padding-top:18px;border-top:1px solid var(--green);color:var(--grey);font-size:.85rem}
+.cover .for b{color:var(--white)}
+.icons{display:flex;gap:20px;margin-top:36px}
+.lead{font-size:1.15rem;max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+.box{background:var(--panel);padding:26px;border-left:3px solid var(--green); transition: transform 0.2s ease, border-color 0.2s ease;}
+.box:hover { transform: translateY(-3px); border-left-color: var(--white); }
+.box .ic{margin-bottom:14px}
+.box p{margin:0;font-size:.92rem}
+.st{list-style:none;display:grid;gap:24px;margin-top:32px}
+.st li{background:var(--panel);display:grid;grid-template-columns:92px 1fr}
+.st .n{background:var(--forest);color:var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-family:var(--head);font-weight:900;font-size:1.6rem}
+.st .n .ic{stroke:var(--green);width:34px;height:34px}
+.st .c{padding:26px}
+.st .c p{font-size:.92rem;margin-bottom:10px}
+.st .c p:last-child{margin:0}
+.lbl{color:var(--green);font-weight:700}
+.row{display:flex;gap:18px;align-items:flex-start;margin-top:22px}
+.row p{margin:0}
+.steps{list-style:none;margin-top:28px;display:grid;gap:14px}
+.steps li{display:flex;gap:14px;align-items:flex-start}
+.principle{margin-top:64px;font-family:var(--head);font-size:clamp(1.05rem,2.8vw,1.5rem);line-height:1.4;max-width:30ch}
+footer{border-top:1px solid var(--green);padding:40px 0;color:var(--grey);font-size:.85rem}
+footer .wrap{display:flex;flex-direction: column; align-items: center; text-align: center; gap:16px;}
+.cta-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 14px 28px;
+  background: var(--green);
+  color: var(--bg);
+  font-family: var(--head);
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+.cta-link:hover {
+  background: var(--white);
+  box-shadow: 0 0 15px rgba(6, 255, 35, 0.5);
+}
+@keyframes pulse-green {
+  0%, 100% { text-shadow: 0 0 5px rgba(6, 255, 35, 0.3); }
+  50% { text-shadow:  0 0 15px rgba(6, 255, 35, 0.8); }
+}
+@media (max-width:720px){section{padding:60px 0}.grid,.grid.three{grid-template-columns:1fr}.st li{grid-template-columns:64px 1fr}.st .n{font-size:1.2rem}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}section,.box,.st li{break-inside:avoid}.cover{min-height:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-paw" viewBox="0 0 24 24"><circle cx="6" cy="11" r="1.8"/><circle cx="10" cy="6.5" r="1.8"/><circle cx="14" cy="6.5" r="1.8"/><circle cx="18" cy="11" r="1.8"/><path d="M12 12c-3 0-5.5 3-5.5 5.2 0 1.8 1.6 2.3 3 2 1-.2 1.7-.5 2.5-.5s1.5.3 2.5.5c1.4.3 3-.2 3-2C17.5 15 15 12 12 12z"/></symbol>
+<symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 13c0-4-3-6-8-6 0 4 3 6 8 6z"/><path d="M12 12c0-3 2-5.5 7-5.5 0 3.5-2.5 5.5-7 5.5z"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 0 5 2 5 5.3"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h13v16H7a2 2 0 0 1-2-2z"/><path d="M9 8h6M9 12h6"/></symbol>
+<symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2 4 2-1-7.5"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M6 3v8M4 3v5a2 2 0 0 0 4 0V3M6 11v10"/><path d="M17 3c-2 2-3 5-3 8h3v10"/></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="1"/><circle cx="9" cy="14" r="3"/><path d="M15 12h3M15 16h3M7 8l10-4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-kit" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="13" rx="3"/><path d="M9 8V6a3 3 0 0 1 6 0v2M9 14h6"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></symbol>
+<symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 2c-4 4-6 9-6 14l3 3 3-2 3 2 3-3c0-5-2-10-6-14z"/><path d="M8 14H4l-2 4h6"/><path d="M16 14h4l2 4h-6"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+</svg>
+
+<header class="cover">
+<div class="wrap">
+  <p class="tag">// Propuesta de colaboración</p>
+  <h1>Expedición<br>Granja Aventura</h1>
+  <p class="sub">Misión de Rescate Ecoselar</p>
+  <p class="lead">Una nave ha aterrizado de emergencia en la granja. La tripulación debe recuperar las piezas perdidas en el territorio para repararla y despegar. Una expedición real guiada por AstroMykos.</p>
+  <div class="icons" aria-hidden="true">
+    <svg class="ic"><use href="#i-rocket"/></svg><svg class="ic"><use href="#i-paw"/></svg><svg class="ic"><use href="#i-sprout"/></svg>
+  </div>
+  <p class="for">Preparada para <b>Granja Aventura</b> por <b>Lost Astronauta SpA</b> // Academia de la Vida</p>
+</div>
+</header>
+
+<section>
+<div class="wrap">
+  <p class="tag">// 1. En qué consiste</p>
+  <h2>Una expedición, no un taller</h2>
+  <p class="lead">Es una jornada de medio día o día completo donde los participantes se convierten en la "tropa de rescate" de AstroMykos, el explorador espacial varado en la granja.</p>
+  <p>La narrativa es el motor: la nave necesita <b>piezas específicas</b> que están ocultas en diferentes zonas del territorio. Cada estación del recorrido entrega un componente vital. AstroMykos guía la misión en terreno, entregando materiales, puntos de hidratación y señales de expedición que enseñan a la tropa a vivir la experiencia con seguridad, asombro y propósito.</p>
+  <p class="dim">La historia no reemplaza el contenido ecológico; es el vehículo para que niños, jóvenes y adultos participen con ganas, aprendan haciendo y recuerden lo vivido.</p>
+  <div class="grid three">
+    <div class="box"><svg class="ic"><use href="#i-users"/></svg><h3>Para quién</h3><p>Familias, centros culturales, organizaciones comunitarias y equipos de trabajo que buscan actividades con sentido y aventura.</p></div>
+    <div class="box"><svg class="ic"><use href="#i-compass"/></svg><h3>Cómo</h3><p>100% al aire libre, práctico y participativo. Se aprende resolviendo desafíos reales del entorno.</p></div>
+    <div class="box"><svg class="ic"><use href="#i-flag"/></svg><h3>Quién lo conduce</h3><p>Lost Astronauta (narrativa, materiales y conducción) en articulación directa con el conocimiento del lugar.</p></div>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <p class="tag">// 2. Objetivo</p>
+  <h2>Qué buscamos lograr</h2>
+  <div class="row"><svg class="ic"><use href="#i-target"/></svg>
+    <p class="lead">Que los participantes conozcan la vida de la granja y se lleven herramientas concretas para cuidar la naturaleza, mientras viven una experiencia de equipo memorable.</p></div>
+  <div class="grid">
+    <div class="box"><svg class="ic sm"><use href="#i-paw"/></svg><h3>Aprender</h3><p>Conocimientos reales sobre fauna, flora, ciclos de semillas y orientación en terreno.</p></div>
+    <div class="box"><svg class="ic sm"><use href="#i-users"/></svg><h3>Colaborar</h3><p>Resolver desafíos en grupo, escuchar, repartir tareas y confiar en la tropa.</p></div>
+    <div class="box"><svg class="ic sm"><use href="#i-sprout"/></svg><h3>Valorar el territorio</h3><p>Entender de dónde viene la comida y la importancia de la soberanía y el cuidado de los recursos.</p></div>
+    <div class="box"><svg class="ic sm"><use href="#i-badge"/></svg><h3>Recordar</h3><p>Llevarse una bitácora, una insignia y la satisfacción de haber "salvado la misión".</p></div>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <p class="tag">// 3. Cómo funciona la jornada</p>
+  <h2>Tres zonas de recuperación de componentes</h2>
+  <p>Los participantes se dividen en <b>escuadrones</b>. Cada escuadrón rota por las tres estaciones para asegurar que todos vivan la experiencia completa sin atochamientos. En cada una, AstroMykos les entrega una pieza de la nave al completar el desafío.</p>
+  <ol class="st">
+    <li><div class="n"><svg class="ic"><use href="#i-paw"/></svg>01</div>
+      <div class="c"><h3>Biomecánica Natural (Animales)</h3>
+        <p><span class="lbl">La misión:</span> Observar a los animales, conocer su alimentación y comportamiento para "calibrar los sensores biológicos" de la nave.</p>
+        <p><span class="lbl">La pieza:</span> Módulo de Conexión Ecosistémica.</p></div></li>
+    <li><div class="n"><svg class="ic"><use href="#i-sprout"/></svg>02</div>
+      <div class="c"><h3>Sistemas de Soporte Vital (Huerta)</h3>
+        <p><span class="lbl">La misión:</span> Reconocer plantas, trabajar la huerta y comprender el ciclo de las semillas como tecnología ancestral de supervivencia.</p>
+        <p><span class="lbl">La pieza:</span> Núcleo de Permacultura y Soberanía.</p></div></li>
+    <li><div class="n"><svg class="ic"><use href="#i-map"/></svg>03</div>
+      <div class="c"><h3>Navegación y Cartografía (Terreno)</h3>
+        <p><span class="lbl">La misión:</span> Dibujar un mapa de la granja, seguir pistas y armar una bitácora de campo colectiva para trazar la ruta de despegue.</p>
+        <p><span class="lbl">La pieza:</span> Unidad de Orientación y Liderazgo.</p></div></li>
+  </ol>
+  <div class="row" style="margin-top:36px"><svg class="ic"><use href="#i-radio"/></svg>
+    <div><h3>El Puente de Mando (Punto Central)</h3>
+    <p>En el centro del campamento se instala una mesa operativa con equipo de audio. Desde ahí AstroMykos da la bienvenida, transmite alertas de misión, marca los cambios de estación y cierra la jornada con el despegue simbólico.</p></div></div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <p class="tag">// 4. Requisito Clave del Lugar</p>
+  <h2>Articulación con el Anfitrión Técnico</h2>
+  <p>Para que la expedición sea auténtica y segura, <b>es indispensable la participación de una persona de la granja</b> que posea conocimiento técnico del territorio (cuidador, agricultor o guía local).</p>
+  <div class="grid">
+    <div class="box"><svg class="ic"><use href="#i-users"/></svg><h3>Rol del Anfitrión</h3>
+      <p>Articular las actividades y dinámicas en función a la realidad del lugar. Validar el manejo de los animales, explicar los cultivos y asegurar que las intervenciones de la "tropa" sean respetuosas y educativas.</p></div>
+    <div class="box"><svg class="ic"><use href="#i-check"/></svg><h3>Trabajo en Dúo</h3>
+      <p>Lost Astronauta pone la narrativa, los materiales, la hidratación, las señales de expedición y la conducción lúdica. El anfitrión pone el saber del territorio. Juntos crean una experiencia irrepetible.</p></div>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <p class="tag">// 5. Registro y Documentación</p>
+  <h2>Entregable Post-Misión</h2>
+  <div class="row" style="align-items: center;">
+    <svg class="ic"><use href="#i-camera"/></svg>
+    <div>
+      <p class="lead">La experiencia no termina cuando la nave despega. Lost Astronauta entrega un <b>paquete de material audiovisual editado</b> de la jornada.</p>
+      <p>Incluye un video resumen de la expedición y un pull de fotografías de alta calidad, optimizados y listos para que la granja los utilice en su documentación interna, difusión y redes sociales. Un recuerdo tangible del impacto generado.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <p class="tag">// 6. Cierre de la jornada</p>
+  <h2>Sincronización y Despegue</h2>
+  <div class="grid">
+    <div class="box"><svg class="ic"><use href="#i-badge"/></svg><h3>Ceremonia de Graduación</h3><p>Cada participante recibe su insignia o polera conmemorativa, certificándolo como <b>Guardián Ecoselar</b> por haber logrado reparar la nave.</p></div>
+    <div class="box"><svg class="ic"><use href="#i-food"/></svg><h3>Compartir</h3><p>Un espacio de camaradería alrededor de los alimentos (preferentemente locales y de la huerta) para consolidar los aprendizajes y fortalecer la comunidad.</p></div>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+  <p class="tag">// 7. Cómo seguimos</p>
+  <h2>Un primer paso sin compromiso</h2>
+  <ul class="steps">
+    <li><svg class="ic sm"><use href="#i-check"/></svg><p><b>La granja aporta:</b> el espacio, los animales, la huerta, su conocimiento del territorio y la figura del anfitrión técnico.</p></li>
+    <li><svg class="ic sm"><use href="#i-check"/></svg><p><b>Lost Astronauta aporta:</b> el diseño de la experiencia, la conducción narrativa, los materiales de expedición y el registro audiovisual.</p></li>
+    <li><svg class="ic sm"><use href="#i-check"/></svg><p><b>Siguiente paso:</b> una conversación en terreno para ajustar la propuesta a sus espacios, conversar los detalles operativos y definir una jornada piloto.</p></li>
+  </ul>
+  <p class="principle">Aprender haciendo, con asombro, en el lugar donde ocurre la vida.</p>
+</div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Lost Astronauta SpA // Academia de la Vida</span>
+    <span>Soberanía, Naturaleza y Artefactos Protónicos</span>
+    <a href="https://lostastronauta.org/academiadelavida" target="_blank" class="cta-link">
+      Conoce más en lostastronauta.org/academiadelavida ↗
+    </a>
+    <span class="dim" style="font-size: 0.75rem; margin-top: 10px;">Santiago, Chile</span>
+  </div>
+</footer>
+
+</body>
+</html>
